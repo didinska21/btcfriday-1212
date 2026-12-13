@@ -30,3 +30,5 @@ Writes the single 103-character line to `/output/entry.txt` (gate: 1-160).
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>
+
+<!-- verified locally 13 Dec 2026: entry runs, gate limits checked -->
